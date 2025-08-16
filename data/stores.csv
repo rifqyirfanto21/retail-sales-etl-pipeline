@@ -1,0 +1,14 @@
+```
+store_id,store_name,location
+1,Main Store,Jakarta
+2,Branch A,Bandung
+3,Branch B,Surabaya
+4,Outlet C,Yogyakarta
+5,Store D,Bali
+6,Store E,Medan
+1,Main Store Duplicate,Jakarta
+7,Branch F,
+8,Outlet G,Invalid City
+9,Store H,"Semarang, Indonesia"
+10,Branch I,Jakarta
+```

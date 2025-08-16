@@ -1,0 +1,26 @@
+```
+product_id,product_name,category,price
+101,Laptop,Elektronik,Rp.15000000
+102,Smartphone,Elektronik,Rp.8000000
+103,Meja,Furnitur,Rp.2000000
+104,Kursi,Furnitur,Rp.1250000
+105,Headphones,Elektronik,Rp.850000
+106,Monitor,Elektronik,Rp.3000000
+107,Tas,Aksesoris,Rp.500000
+108,Pensil,Alat Tulis,Rp.12000
+109,Notebook,Alat Tulis,Rp.35000
+110,Air Mineral,Aksesoris,Rp.12000
+111,Keyboard,elektronik,1500000 Rp
+112,Mouse,Elektronik,Rp.-500000
+113,Printer,furnitur,Rp.2500000
+114,Lampu, Furnitur ,Rp.300000
+115,Charger,Elektronik,NA
+116,Backpack,Aksesoris,Rp.750000
+117,Pen,alat tulis,Rp.5000
+118,Book,Alat Tulis,Rp.45000
+119,Bottle,Aksesoris,Rp.15000
+120,Tablet,Elektronik,Rp.10000000
+101,Laptop,Elektronik,Rp.15000000
+121,Speakers,Elektronik,"Rp. 1200000"
+122,Desk Lamp,Furnitur,Invalid
+```
