@@ -1,5 +1,6 @@
 from config.setting import PRODUCTS_PATH, STORES_PATH, TRANSACTIONS_PATH, USERS_PATH, OUTPUT_PATH
 from scripts.extract import extract_csv, extract_json
+from scripts.transform import transform_data_products, transform_data_stores, transform_data_transactions, transform_data_users, merge_data
 
 #Extract Files
 products_df = extract_csv(PRODUCTS_PATH)
@@ -8,3 +9,10 @@ transactions_df = extract_csv(TRANSACTIONS_PATH)
 users_df = extract_json(USERS_PATH)
 
 #Transform Data
+transformed_products = transform_data_products(products_df)
+transformed_stores = transform_data_stores(stores_df)
+transformed_transactions = transform_data_transactions(transactions_df)
+transformed_users = transform_data_users(users_df)
+
+merged_data = merge_data(transformed_products, transformed_stores, transformed_transactions, transformed_users)
+print(merged_data)
