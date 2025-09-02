@@ -17,6 +17,10 @@ transformed_users = transform_data_users(users_df)
 
 merged_data = merge_data(transformed_products, transformed_stores, transformed_transactions, transformed_users)
 
-#Load Data
+#Load Data to CSV
 save_to_csv(merged_data, OUTPUT_PATH)
 print(f"ETL successful, data saved to {OUTPUT_PATH}")
+
+save_to_csv(transformed_products, "warehouse/dim_products.csv")
+save_to_csv(transformed_stores, "warehouse/dim_stores.csv")
+save_to_csv(transformed_users, "warehouse/dim_users.csv")

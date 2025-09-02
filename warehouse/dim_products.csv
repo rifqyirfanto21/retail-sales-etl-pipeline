@@ -1,0 +1,23 @@
+product_id,product_name,category,price,currency,is_negative_price,is_NaN
+101,Laptop,Elektronik,15000000.0,IDR,False,False
+102,Smartphone,Elektronik,8000000.0,IDR,False,False
+103,Meja,Furnitur,2000000.0,IDR,False,False
+104,Kursi,Furnitur,1250000.0,IDR,False,False
+105,Headphones,Elektronik,850000.0,IDR,False,False
+106,Monitor,Elektronik,3000000.0,IDR,False,False
+107,Tas,Aksesoris,500000.0,IDR,False,False
+108,Pensil,Alat Tulis,12000.0,IDR,False,False
+109,Notebook,Alat Tulis,35000.0,IDR,False,False
+110,Air Mineral,Aksesoris,12000.0,IDR,False,False
+111,Keyboard,Elektronik,1500000.0,IDR,False,False
+112,Mouse,Elektronik,500000.0,IDR,True,False
+113,Printer,Furnitur,2500000.0,IDR,False,False
+114,Lampu,Furnitur,300000.0,IDR,False,False
+115,Charger,Elektronik,2373700.0,IDR,False,True
+116,Backpack,Aksesoris,750000.0,IDR,False,False
+117,Pen,Alat Tulis,5000.0,IDR,False,False
+118,Book,Alat Tulis,45000.0,IDR,False,False
+119,Bottle,Aksesoris,15000.0,IDR,False,False
+120,Tablet,Elektronik,10000000.0,IDR,False,False
+121,Speakers,Elektronik,1200000.0,IDR,False,False
+122,Desk Lamp,Furnitur,2373700.0,IDR,False,True
