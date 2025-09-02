@@ -8,3 +8,12 @@ USERS_PATH = "data/users.json"
 #Output File Path
 
 OUTPUT_PATH = "warehouse/fact_sales.csv"
+
+#DB Connection Settings
+DB_CONFIG = {
+    "host": "localhost",
+    "port": "5432",
+    "database": "retail-sales-etl-pipeline",
+    "user": "postgres",
+    "password": "97745022abc"
+}
