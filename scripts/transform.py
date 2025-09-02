@@ -9,7 +9,7 @@ def transform_data_products(products_df):
     products_df['price'] = pd.to_numeric(products_df['price'], errors='coerce')
     products_df['is_negative_price'] = products_df['price'] < 0 #refering to the original state before replacing the value
     products_df['price'] = products_df['price'].abs()
-    products_df['is_NaN'] = products_df['price'].isna() #refering to the original state before replacing the value
+    products_df['is_nan'] = products_df['price'].isna() #refering to the original state before replacing the value
     #after discussing with product owner, we agreed to fill NaN values with the mean
     products_df['price'] = products_df['price'].fillna(products_df['price'].mean())
     return products_df
