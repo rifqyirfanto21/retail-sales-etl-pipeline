@@ -1,6 +1,7 @@
 from config.setting import PRODUCTS_PATH, STORES_PATH, TRANSACTIONS_PATH, USERS_PATH, OUTPUT_PATH
 from scripts.extract import extract_csv, extract_json
 from scripts.transform import transform_data_products, transform_data_stores, transform_data_transactions, transform_data_users, merge_data
+from scripts.load import save_to_csv
 
 #Extract Files
 products_df = extract_csv(PRODUCTS_PATH)
@@ -15,4 +16,7 @@ transformed_transactions = transform_data_transactions(transactions_df)
 transformed_users = transform_data_users(users_df)
 
 merged_data = merge_data(transformed_products, transformed_stores, transformed_transactions, transformed_users)
-print(merged_data)
+
+#Load Data
+save_to_csv(merged_data, OUTPUT_PATH)
+print(f"ETL successful, data saved to {OUTPUT_PATH}")

@@ -51,4 +51,4 @@ def merge_data(transformed_products, transformed_stores, transformed_transaction
                                             .merge(transformed_stores, on='store_id', how='left') \
                                             .merge(transformed_users, on='user_id', how='left')
     merged_data['amount'] = merged_data['quantity'] * merged_data['price']
-    return merged_data.info()
+    return merged_data
