@@ -14,6 +14,6 @@ DB_CONFIG = {
     "host": "localhost",
     "port": "5432",
     "database": "retail-sales-etl-pipeline",
-    "user": "postgres",
-    "password": "97745022abc"
+    "user": "test-purwa",
+    "password": "purwade123"
 }
